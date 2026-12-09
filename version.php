@@ -25,12 +25,12 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$plugin->version   = 2025081300;
+$plugin->version   = 2026120900;
 $plugin->requires = 2024100700; // 4.5.
-$plugin->supported = [405, 405];
+$plugin->supported = [405, 503];
 $plugin->component = 'theme_community';
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '400.0.5';
+$plugin->release = '503.0.1';
 $plugin->dependencies = [
     'theme_boost'  => 2024100700
 ];
