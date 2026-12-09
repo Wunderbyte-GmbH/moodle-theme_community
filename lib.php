@@ -155,3 +155,21 @@ function theme_community_moove_template(string $name): string {
     }
     return 'theme_moove/drawers';
 }
+
+/**
+ * Get the user preferences used by the theme layouts.
+ *
+ * Preferences drawer-open-index and drawer-open-block are declared by theme_boost.
+ *
+ * @return array[]
+ */
+function theme_community_user_preferences(): array {
+    return [
+        'drawer-open-nav' => [
+            'type' => PARAM_ALPHA,
+            'null' => NULL_NOT_ALLOWED,
+            'default' => 'true',
+            'permissioncallback' => [core_user::class, 'is_current_user'],
+        ],
+    ];
+}

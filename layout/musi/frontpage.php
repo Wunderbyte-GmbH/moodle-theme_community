@@ -33,10 +33,6 @@ $addblockbutton = $OUTPUT->addblockbutton();
 
 $theme = theme_config::load('musi');
 
-user_preference_allow_ajax_update('drawer-open-nav', PARAM_ALPHA);
-user_preference_allow_ajax_update('drawer-open-index', PARAM_BOOL);
-user_preference_allow_ajax_update('drawer-open-block', PARAM_BOOL);
-
 if (isloggedin()) {
     $courseindexopen = (get_user_preferences('drawer-open-index', true) == true);
     $blockdraweropen = (get_user_preferences('drawer-open-block') == true);
@@ -115,7 +111,6 @@ $templatecontext = [
     'addblockbutton' => $addblockbutton,
     'footnote' => $theme->settings->footnote,
 ];
-
 
 $templatecontext = array_merge($templatecontext, slideshow());
 
