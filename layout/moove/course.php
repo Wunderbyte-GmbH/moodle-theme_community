@@ -129,4 +129,4 @@ $templatecontext = [
 
 $templatecontext = array_merge($templatecontext, $themesettings->footer());
 
-echo $OUTPUT->render_from_template('theme_moove/course', $templatecontext);
+echo $OUTPUT->render_from_template(theme_community_moove_template('course'), $templatecontext);

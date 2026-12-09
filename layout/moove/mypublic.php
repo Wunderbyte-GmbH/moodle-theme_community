@@ -102,4 +102,4 @@ $themesettings = new \theme_moove\util\settings();
 
 $templatecontext = array_merge($templatecontext, $themesettings->footer());
 
-echo $OUTPUT->render_from_template('theme_moove/mypublic', $templatecontext);
+echo $OUTPUT->render_from_template(theme_community_moove_template('mypublic'), $templatecontext);

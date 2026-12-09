@@ -122,4 +122,4 @@ $templatecontext = [
 
 $templatecontext = array_merge($templatecontext, $themesettings->footer());
 
-echo $OUTPUT->render_from_template('theme_moove/incourse', $templatecontext);
+echo $OUTPUT->render_from_template(theme_community_moove_template('incourse'), $templatecontext);

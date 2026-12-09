@@ -138,3 +138,20 @@ function theme_community_pluginfile($course, $cm, $context, $filearea, $args, $f
         send_file_not_found();
     }
 }
+
+/**
+ * Returns the Moove template to render for a layout.
+ *
+ * Moove 5.3 removed the course, incourse and mypublic templates and renders
+ * those pages through drawers instead, so fall back to it when missing.
+ *
+ * @param string $name Moove template name, e.g. 'course'.
+ * @return string
+ */
+function theme_community_moove_template(string $name): string {
+    $moovedir = core_component::get_component_directory('theme_moove');
+    if ($moovedir && file_exists($moovedir . '/templates/' . $name . '.mustache')) {
+        return 'theme_moove/' . $name;
+    }
+    return 'theme_moove/drawers';
+}
